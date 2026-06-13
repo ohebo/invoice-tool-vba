@@ -1,0 +1,18 @@
+﻿2026-06-14 01:18:21 Starting Excel QA.
+2026-06-14 01:18:23 Running tax self test.
+2026-06-14 01:18:23 税計算自己テスト: OK
+2026-06-14 01:18:23 Scenario start: TEST10_FLOOR
+2026-06-14 01:18:25 TEST10_FLOOR (切り捨て): OK total=1466
+2026-06-14 01:18:25 Scenario start: TEST8_ROUND
+2026-06-14 01:18:27 TEST8_ROUND (四捨五入): OK total=1440
+2026-06-14 01:18:27 Scenario start: TESTMIX_GROUP_FLOOR
+2026-06-14 01:18:30 TESTMIX_GROUP_FLOOR (切り捨て): OK total=1450
+2026-06-14 01:18:30 Checking invoice text.
+2026-06-14 01:18:31 軽減税率の※注記: OK
+2026-06-14 01:18:31 インボイス必須項目の主要表示: OK
+2026-06-14 01:18:31 Exporting PDF.
+2026-06-14 01:18:32 PDF出力: OK (.\dist\qa_pdf\請求書_株式会社青空 御中_TESTMIX_GROUP_FLOOR.pdf)
+2026-06-14 01:18:32 Checking validation.
+2026-06-14 01:18:32 登録番号バリデーション: OK
+2026-06-14 01:18:32 請求履歴・処理ログ更新: OK
+2026-06-14 01:18:32 QA complete.
